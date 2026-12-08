@@ -6,7 +6,7 @@ servers. It answers questions from a library kept on the machine itself
 geography) and shows the passages each answer came from. It also works out
 maths and shows the working, sets practice questions, and shows the right
 emergency number and first-aid steps for 195 countries and territories.
-Once installed, it needs no internet connection, has no accounts and sends
+Phones, tablets and Chromebooks use it through a web browser. Once installed, it needs no internet connection, has no accounts and sends
 nothing anywhere.
 
 ```
